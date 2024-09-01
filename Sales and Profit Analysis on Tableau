@@ -1,0 +1,24 @@
+Sales and Profit Analysis Dashboard
+
+Overview
+This Tableau dashboard was created to provide a comprehensive analysis of sales performance and profit ratios across various U.S. states and regions. The data was segmented by product sub-categories to offer a more granular view. This tool was designed to support data-driven decision-making by offering clear insights into regional and product-level sales and profitability.
+
+Key Insights
+
+1. Profit Ratio by State (Map)
+•	Insight: The map visualisation displayed profit ratios across different U.S. states, using a colour gradient where orange indicated lower profit margins and blue indicated higher margins. Central and Eastern states generally exhibited higher profit ratios, while the West and South showed more variation.
+•	Aim: This visualisation was intended to highlight regions with strong or weak profit margins, providing valuable information for strategic decisions.
+
+2. Sales by Sub-Category & Region (Bar Chart)
+•	Insight: The bar chart broke down sales figures by product sub-categories across the East, West, Central, and South regions. It revealed that products like "Chairs" and "Copiers" were particularly strong performers in the Central and East regions, while the South lagged behind in most categories.
+•	Aim: This chart aimed to identify which products performed best in each region, supporting more targeted sales strategies and effective inventory management.
+
+3. Sales by Region and State (Table)
+•	Insight: The table provided a detailed breakdown of sales figures at the state level within each region. Significant variation in sales performance was observed even within the same region, suggesting diverse market dynamics.
+•	Aim: The table was designed to offer a granular view of state-level sales performance, enabling stakeholders to tailor strategies for specific markets.
+
+Purpose
+The dashboard was crafted to help stakeholders make informed, data-driven decisions. By providing actionable insights into sales and profitability at both regional and product levels, it aimed to identify trends, address challenges, and capitalise on growth opportunities.
+
+You can view and explore this Tableau dashboard here:
+https://public.tableau.com/app/profile/faadumo.abdalle/viz/FirstDashboard_17241829769130/August?publish=yes 
